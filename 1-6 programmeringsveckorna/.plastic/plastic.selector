@@ -1,0 +1,4 @@
+repository "1-6 programmeringsveckorna/1-6 programmeringsveckorna@5774106653926@cloud"
+  path "/"
+    br "/main"
+    co "/main"
